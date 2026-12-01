@@ -59,4 +59,4 @@ La versión final está en `master`.
 - Cambiar el origen (URL, fichero o texto) no obliga a cambiar `RandomUserReader`, porque recibe un `InputStream`.
 
 ## Vídeo
-[Enlace al vídeo]
+https://youtu.be/LIyFYDuHMAU
